@@ -1,0 +1,18 @@
+[
+  {
+    "id": "xaq1us8jd",
+    "profileId": "0328e40d-1c6b-4866-bc87-49544c3c76c4",
+    "scheduledTime": "2025-12-09T10:15:24.977Z",
+    "productUrl": "https://shop.example.com/limited-product",
+    "checkoutUrl": "https://shop.example.com/checkout",
+    "selectors": {
+      "emailSelector": "input[type=email]",
+      "passwordSelector": "input[type=password]",
+      "loginSubmitSelector": "button[type=submit]",
+      "addToCartSelector": ".add-to-cart-btn",
+      "checkoutSubmitSelector": ".place-order-btn"
+    },
+    "status": "failed",
+    "result": "browserType.launch: Executable doesn't exist at /home/pirago-work/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome\n╔═════════════════════════════════════════════════════════════════════════╗\n║ Looks like Playwright Test or Playwright was just installed or updated. ║\n║ Please run the following command to download new browsers:              ║\n║                                                                         ║\n║     npx playwright install                                              ║\n║                                                                         ║\n║ <3 Playwright Team                                                      ║\n╚═════════════════════════════════════════════════════════════════════════╝"
+  }
+]

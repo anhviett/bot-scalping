@@ -1,0 +1,46 @@
+[
+  {
+    "id": "a914ad70-04dd-4457-8085-ba2577bc3aba",
+    "name": "Profile 1",
+    "email": "user@example.com",
+    "password": "your_password",
+    "proxy": "http://proxy-ip:proxy-port",
+    "proxyUsername": "proxy_user",
+    "proxyPassword": "proxy_pass",
+    "createdAt": "2025-12-09T10:08:17.287Z",
+    "isActive": true
+  },
+  {
+    "id": "0328e40d-1c6b-4866-bc87-49544c3c76c4",
+    "name": "Account1",
+    "email": "user1@gmail.com",
+    "password": "pass123",
+    "proxy": "http://proxy1.com:8080",
+    "proxyUsername": "user",
+    "proxyPassword": "pass",
+    "createdAt": "2025-12-09T10:11:30.520Z",
+    "isActive": true
+  },
+  {
+    "id": "f7b6386f-03a5-48a4-958a-5c4cb0da668e",
+    "name": "Account2",
+    "email": "user2@gmail.com",
+    "password": "pass123",
+    "proxy": "http://proxy1.com:8080",
+    "proxyUsername": "user",
+    "proxyPassword": "pass",
+    "createdAt": "2025-12-09T10:11:52.518Z",
+    "isActive": true
+  },
+  {
+    "id": "17757f13-56e2-432b-8989-0998bebe2363",
+    "name": "Account3",
+    "email": "user3@gmail.com",
+    "password": "pass123",
+    "proxy": "http://proxy1.com:8080",
+    "proxyUsername": "user",
+    "proxyPassword": "pass",
+    "createdAt": "2025-12-09T10:12:03.893Z",
+    "isActive": true
+  }
+]
